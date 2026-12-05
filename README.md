@@ -30,7 +30,7 @@ A small scratchpad for thoughts you want to keep nearby for a little while. Open
 ## Install
 
 ```bash
-paseo plugin install npm:@kevlai22/paseo-notes@0.1.0
+paseo plugin install npm:@kevlai22/paseo-notes@0.1.1
 ```
 
 Then open **Notes** from the Paseo sidebar. To update, install the new version with Paseo's plugin update controls or remove and reinstall the plugin.

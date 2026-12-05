@@ -1,12 +1,12 @@
 {
   "name": "@kevlai22/paseo-notes",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "lockfileVersion": 3,
   "requires": true,
   "packages": {
     "": {
       "name": "@kevlai22/paseo-notes",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "license": "MIT",
       "dependencies": {
         "@getpaseo/plugin": "0.16.1",
